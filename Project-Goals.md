@@ -31,16 +31,23 @@
       * 팀원들과 채팅 가능
 
 ### Advanced
+* profile(유저 프로필)
+   * 이미지 업로드
 * recruit
    * 책갈피 기능
-* workspace
-   * 알람 기능
+   * 이미지 업로드
+* chat
+   * 채팅방 나누기
+
 
 ### Nightmare
 * recruit
    * [지원하기] 버튼 추가
+   * [workspace] 외에도 DM으로 대화하기
 * workspace
+   * 알람 기능
    * chat
       * 채팅에서 이미지, 파일 전송 가능
+      * DM기능 추가
    * zoom
       * 화상회의 기능
