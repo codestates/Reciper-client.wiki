@@ -5,6 +5,7 @@
 ### 유저 관점
 ![My First Board (1)](https://user-images.githubusercontent.com/77570843/117758251-a3d03a00-b25c-11eb-8e7a-ae43d1528146.jpg)
 
+### detail
 1. 로그인
 ![My First Board (2)](https://user-images.githubusercontent.com/77570843/117758255-a599fd80-b25c-11eb-9080-b52a1775f2f1.jpg)
 
