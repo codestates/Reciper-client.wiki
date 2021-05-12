@@ -18,6 +18,7 @@ last update: 2021-05-12
 ![express](https://img.shields.io/badge/BACK-Express-000000?style=for-the-badge&logo=Express&logoColor=white)  
 ![mysql](https://img.shields.io/badge/BACK-MYSQL-4479A1?style=for-the-badge&logo=MySQL&logoColor=white)  
 ![typeORM](https://img.shields.io/badge/BACK-TYPEORM-E33323?style=for-the-badge&logo=Exercism&logoColor=white)  
+![JWT](https://img.shields.io/badge/BACK-JSON_Web_Tokens-000000?style=for-the-badge&logo=JSON%20Web%20Tokens&logoColor=white)    
 
 ###  INFRA
 ![AWS](https://img.shields.io/badge/INFRA-AMAZON_AWS-232F3E?style=for-the-badge&logo=Amazon%20AWS&logoColor=white)  
