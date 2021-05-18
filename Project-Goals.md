@@ -1,6 +1,6 @@
 # 📌 프로젝트 요구 사항
 
-### Bare minimum requirements
+## Bare minimum requirements
 * 로그인
    * OAuth 인증 로그인(google, github)
    * 이메일을 이용한 passwordless 방식 로그인 (nodemailer)
@@ -40,7 +40,7 @@
    * chat
       * 팀원들과 채팅 가능
 
-### Advanced
+## Advanced
 * profile(유저 프로필)
    * 이미지 업로드
 * recruit
@@ -51,7 +51,7 @@
    * 채팅방 나누기(방 여러개 생성)
 
 
-### Nightmare
+## Nightmare
 * recruit
    * [지원하기] 버튼 추가
    * [workspace] 외에도 DM으로 대화하기
