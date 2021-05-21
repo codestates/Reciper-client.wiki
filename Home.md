@@ -1,4 +1,12 @@
-# 🍽 Reciper
+<br/>  
+
+![logo](https://user-images.githubusercontent.com/77570843/118990896-3cce2600-b9be-11eb-8bbe-e36979a1041b.png) 
+![name](https://user-images.githubusercontent.com/77570843/119068141-89494e00-ba1e-11eb-8d7a-e8823aa85675.png)
+<br/>
+
+## 🎉 **Reciper에 오신 것을 환영합니다!** 🎉
+
+<br/>
 
 프로젝트 협업 툴 + 팀원 모집 기능   
 
