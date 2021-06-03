@@ -1,7 +1,5 @@
 # 🛠 사용 stack
 
-last update: 2021-06-03   
-
 ### COMMON
 ![TypeScript](https://img.shields.io/badge/COMMON-TYPESCRIPT-3178C6?style=for-the-badge&logo=TypeScript&logoColor=white)
 ![Socket.io](https://img.shields.io/badge/BACK-Socket.io-010101?style=for-the-badge&logo=Socket-dot-io&logoColor=white)  
