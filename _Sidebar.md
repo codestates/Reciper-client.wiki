@@ -1,6 +1,6 @@
-# About Project
-   * [Reciper](https://github.com/codestates/Reciper-client/wiki)
-   * [Stack](https://github.com/codestates/Reciper-client/wiki/Stack)
+## About Project
+### [Reciper](https://github.com/codestates/Reciper-client/wiki)
+### [Stack](https://github.com/codestates/Reciper-client/wiki/Stack)
 
 # TEAM: 곽이정신
    * [Team Members](https://github.com/codestates/Reciper-client/wiki/Team-Members)
