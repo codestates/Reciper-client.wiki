@@ -1,3 +1,3 @@
 # ⛱ SiteMap
 
-![My First Board](https://user-images.githubusercontent.com/77570843/117746831-04a14780-b248-11eb-986c-b49b03b3d196.jpg)
+![SiteMap](https://user-images.githubusercontent.com/77570843/120903548-a5d1c100-c681-11eb-8972-dbbdef3e72b0.jpg)
