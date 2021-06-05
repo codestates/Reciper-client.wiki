@@ -39,5 +39,5 @@
 ![CloudFront](https://img.shields.io/badge/INFRA-CloudFront-E15343?style=for-the-badge&logo=Amazon%20AWS&logoColor=white)
 ![S3](https://img.shields.io/badge/INFRA-S3-E15343?style=for-the-badge&logo=Amazon%20AWS&logoColor=white)  
 
-## Architecture
+# 🔨 Architecture
 ![stack_diagram](https://user-images.githubusercontent.com/77570843/120578890-7fcdd600-c461-11eb-9134-44ce31db21a3.png)
