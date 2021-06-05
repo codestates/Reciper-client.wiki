@@ -1,6 +1,8 @@
 # 📌 프로젝트 요구 사항
 Bare minimum, Advanced를 모두 구현 완료하였고 Nightmare에서 일부 구현하였습니다.    
 
+<br/>
+
 ## 💡 Bare minimum requirements
 ### 0. Landing(서비스 소개)
 * 서비스 소개(interaction 구현)
