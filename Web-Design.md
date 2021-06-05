@@ -1,7 +1,13 @@
 # 🏠 Web Design
 
-## 로그인
-![스크린샷 2021-05-11 오후 1 36 24](https://user-images.githubusercontent.com/77570843/117759785-5a351e80-b25f-11eb-9104-0535b1df8a62.png)
+## 1. Login(로그인)
+<details>
+<summary>Click to toggle contents of `code`</summary>
+<div markdown="1">       
+  ![스크린샷 2021-05-11 오후 1 36 24](https://user-images.githubusercontent.com/77570843/117759785-5a351e80-b25f-11eb-9104-0535b1df8a62.png)
+</div>
+</details>
+
 
 ## 프로필
 ### 프로필 조회
