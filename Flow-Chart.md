@@ -1,4 +1,4 @@
-# 🏃‍♂️ flow chart
+# 🏃‍♂️ Flow Chart
 
 <details>
 <summary>SR 단계에서 작성한 flowchart (유저 관점)</summary>     
