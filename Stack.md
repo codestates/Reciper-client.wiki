@@ -29,7 +29,7 @@
 ![Nodemailer](https://img.shields.io/badge/BACK-nodemailer-29A6DB?style=for-the-badge&logo=Campaign%20Monitor&logoColor=white)  
 
 
-###  INFRA
+###  INFRA (Deploy)
 ![AWS](https://img.shields.io/badge/INFRA-AMAZON_AWS-232F3E?style=for-the-badge&logo=Amazon%20AWS&logoColor=white)  
 ![EC2](https://img.shields.io/badge/INFRA-EC2-F58536?style=for-the-badge&logo=Amazon%20AWS&logoColor=white)  
 ![RDS](https://img.shields.io/badge/INFRA-RDS-5294CF?style=for-the-badge&logo=Amazon%20AWS&logoColor=white)  
