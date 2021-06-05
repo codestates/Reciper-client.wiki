@@ -1,10 +1,10 @@
 ## About Project
-### [Reciper](https://github.com/codestates/Reciper-client/wiki)
-### [Stack](https://github.com/codestates/Reciper-client/wiki/Stack)
+* [Reciper](https://github.com/codestates/Reciper-client/wiki)
+* [Stack](https://github.com/codestates/Reciper-client/wiki/Stack)
 
 # TEAM: 곽이정신
-   * [Team Members](https://github.com/codestates/Reciper-client/wiki/Team-Members)
-   * [Team Rule](https://github.com/codestates/Reciper-client/wiki/Team-Rule)
+* [Team Members](https://github.com/codestates/Reciper-client/wiki/Team-Members)
+* [Team Rule](https://github.com/codestates/Reciper-client/wiki/Team-Rule)
 
 # Service Requirements
    * [Project Goals](https://github.com/codestates/Reciper-client/wiki/Project-Goals)
