@@ -8,7 +8,9 @@
 ![GitHub](https://img.shields.io/badge/COMMON-GitHub-181717?style=for-the-badge&logo=GitHub&logoColor=white)
 ![Notion](https://img.shields.io/badge/COMMON-Notion-000000?style=for-the-badge&logo=Notion&logoColor=white)
 ![Figma](https://img.shields.io/badge/COMMON-Figma-F24E1E?style=for-the-badge&logo=Figma&logoColor=white)
-![Miro](https://img.shields.io/badge/COMMON-Miro-050038?style=for-the-badge&logo=Miro&logoColor=white)
+![Miro](https://img.shields.io/badge/COMMON-Miro-050038?style=for-the-badge&logo=Miro&logoColor=white)   
+![Postman](https://img.shields.io/badge/COMMON-Postman-FF6C37?style=for-the-badge&logo=Postman&logoColor=white)
+![MySQL Workbench](https://img.shields.io/badge/COMMON-MySQL_Workbench-4479A1?style=for-the-badge&logo=MySQL&logoColor=white)
 
 ### FRONT-END
 ![React](https://img.shields.io/badge/FRONT-REACT-61DAFB?style=for-the-badge&logo=React&logoColor=white)  
@@ -37,5 +39,5 @@
 ![CloudFront](https://img.shields.io/badge/INFRA-CloudFront-E15343?style=for-the-badge&logo=Amazon%20AWS&logoColor=white)
 ![S3](https://img.shields.io/badge/INFRA-S3-E15343?style=for-the-badge&logo=Amazon%20AWS&logoColor=white)  
 
-### diagram
+## Architecture
 ![stack_diagram](https://user-images.githubusercontent.com/77570843/120578890-7fcdd600-c461-11eb-9134-44ce31db21a3.png)
