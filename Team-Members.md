@@ -87,9 +87,7 @@
 - scroll에 따른 애니메이션 구현
 - 리뷰 상세 보기 modal 구현
 - 맨 위로 가기 기능 구현
-
 ### Login(로그인)
-
 - Login modal 스타일링
 - 로그인할 때 안내 메시지, 유효성 검사 구현
 - 로그아웃 기능 구현
@@ -119,7 +117,7 @@
 ### 정송이  <a href="https://github.com/lovelysi0113" target="_blank"><img src="https://img.shields.io/badge/GITHUB-lovelysi0113-5294E2?style=for-the-badge&logo=GitHub&logoColor=white"/></a>
 - **Role** : Team Leader
 - **Position** : Back-End
-- **Stack** : **`TypeScript` `Socket.io` `Axios` `Node.js` `Express.js` `mySQL` `typeORM` `JWT` `Nodemailer` `AWS`**
+- **Stack** : **`TypeScript` `Socket.io` `Axios` `Node.js` `Express.js` `mySQL` `typeORM` `Nodemailer` `AWS`**
 - **Works** :
     <details>
     <summary>💻 Contribution</summary>     
