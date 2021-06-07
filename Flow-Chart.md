@@ -14,7 +14,7 @@
 </details>
 
 ## Client Side Flow Chart
-// 사진 넣기
+![front](https://user-images.githubusercontent.com/77570843/121053267-23b6d900-c7f6-11eb-9147-9b51b5a9ea4d.png)
 
 ## Server Side Flow Chart
 ![back1](https://user-images.githubusercontent.com/77570843/120968408-cc881880-c7a3-11eb-9bc5-c29f3db5da2b.png)
