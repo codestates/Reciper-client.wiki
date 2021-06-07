@@ -1,6 +1,6 @@
 <br/>  
 
-![logo](https://user-images.githubusercontent.com/77570843/119070031-38d3ef80-ba22-11eb-97f9-704de18d9c23.png) 
+![로고](https://user-images.githubusercontent.com/77570843/120951605-31cc1180-c784-11eb-92aa-5f1d297a3df1.png)
 
 <br/>
 
