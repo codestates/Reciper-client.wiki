@@ -1,4 +1,4 @@
-# 🛠 사용 stack
+# 🛠 기술 stack
 
 ### COMMON
 ![TypeScript](https://img.shields.io/badge/COMMON-TYPESCRIPT-3178C6?style=for-the-badge&logo=TypeScript&logoColor=white)
